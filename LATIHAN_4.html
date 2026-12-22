@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Input Output - Zahran Nibras</title>
+  </head>
+  <body>
+    <h3>Latihan Input Output</h3>
+
+    <!-- Komponen input nama -->
+    <div>
+      <label for="txt_nama">Nama :</label>
+      <input id="txt_nama" type="text" value="Zahran Nibras" placeholder="Masukkan nama" />
+    </div>
+
+    <!-- Komponen input NPM -->
+    <div style="margin-top: 8px">
+      <label for="txt_npm">NPM :</label>
+      <input id="txt_npm" type="text" value="24312262" placeholder="Masukkan NPM" />
+    </div>
+
+    <!-- Area output -->
+    <div>
+      <p class="txt_hasil">Nama Saya :</p>
+    </div>
+
+    <!-- Komponen tombol -->
+    <div>
+      <button id="btn_proses" type="button">Proses</button>
+    </div>
+
+    <!-- JavaScript internal -->
+    <script>
+      // Buat variabel untuk komponen
+      const inputNama = document.getElementById("txt_nama");
+      const inputNpm = document.getElementById("txt_npm");
+      const hasil = document.getElementsByClassName("txt_hasil")[0];
+      const btnProses = document.querySelector("#btn_proses");
+
+      // Fungsi menampilkan hasil
+      function tampilkanHasil() {
+        const nama = inputNama.value.trim();
+        const npm = inputNpm.value.trim();
+
+        if (!nama || !npm) {
+          hasil.textContent = "Nama Saya : (Silakan isi Nama dan NPM terlebih dahulu)";
+          return;
+        }
+
+        hasil.textContent = `Nama Saya : ${nama} (NPM: ${npm})`;
+      }
+
+      // Event klik tombol Proses
+      btnProses.addEventListener("click", tampilkanHasil);
+
+      // Izinkan tekan Enter pada input untuk memproses
+      [inputNama, inputNpm].forEach((input) => {
+        input.addEventListener("keydown", (event) => {
+          if (event.key === "Enter") {
+            tampilkanHasil();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kumpulan Latihan JavaScript - Zahran Nibras</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: #222222;
+        background-color: #fafafa;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        background-color: #ffffff;
+        border-bottom: 3px solid #a51c37;
+        padding: 20px;
+      }
+
+      header img {
+        max-height: 64px;
+      }
+
+      main {
+        flex: 1;
+        width: 100%;
+        max-width: 820px;
+        margin: 32px auto;
+        padding: 0 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+        margin: 0 0 8px;
+        color: #a51c37;
+      }
+
+      .subtitle {
+        margin: 0 0 24px;
+        color: #555555;
+        font-size: 14px;
+      }
+
+      .card-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 16px;
+      }
+
+      .card {
+        background-color: #ffffff;
+        border: 1px solid #e0e0e0;
+        border-left: 4px solid #a51c37;
+        border-radius: 8px;
+        padding: 16px;
+        text-decoration: none;
+        color: inherit;
+        transition: box-shadow 0.15s ease, transform 0.15s ease;
+      }
+
+      .card:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        transform: translateY(-2px);
+      }
+
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 16px;
+        color: #a51c37;
+      }
+
+      .card p {
+        margin: 0;
+        font-size: 13px;
+        color: #555555;
+      }
+
+      footer {
+        padding: 16px 20px;
+        background-color: #a51c37;
+        color: #ffffff;
+        text-align: center;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="images/logo.png" alt="Logo Universitas Teknokrat Indonesia" />
+    </header>
+
+    <main>
+      <h1>Kumpulan Latihan JavaScript</h1>
+      <p class="subtitle">
+        Zahran Nibras &bull; NPM: 24312262 &bull; Informatika 2024 &bull; FTIK
+      </p>
+
+      <div class="card-list">
+        <a class="card" href="LATIHAN_2.html">
+          <h2>Latihan 2 &mdash; Variabel</h2>
+          <p>Deklarasi <code>const</code>, <code>let</code>, konkatenasi, dan template literal.</p>
+        </a>
+
+        <a class="card" href="LATIHAN_3.html">
+          <h2>Latihan 3 &mdash; External JS</h2>
+          <p>Pemanggilan file eksternal <code>scripts/script_3.js</code>.</p>
+        </a>
+
+        <a class="card" href="LATIHAN_4.html">
+          <h2>Latihan 4 &mdash; Input Output</h2>
+          <p>Pengambilan input Nama dan NPM serta penampilan hasil ke halaman.</p>
+        </a>
+
+        <a class="card" href="LATIHAN_5.html">
+          <h2>Latihan 5 &mdash; Function</h2>
+          <p>Fungsi biasa dan percabangan <code>if/else</code> untuk status kelulusan.</p>
+        </a>
+
+        <a class="card" href="LATIHAN_6.html">
+          <h2>Latihan 6 &mdash; Arrow Function</h2>
+          <p>Arrow function dan operator ternary untuk status kelulusan.</p>
+        </a>
+
+        <a class="card" href="LATIHAN_7.html">
+          <h2>Latihan 7 &mdash; Array &amp; Object</h2>
+          <p>Tabel data mahasiswa dengan fitur tambah, hapus, dan validasi duplikat NPM.</p>
+        </a>
+      </div>
+    </main>
+
+    <footer>&copy; 2026. Zahran Nibras (NPM: 24312262)</footer>
+  </body>
+</html>

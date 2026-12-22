@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variabel - Zahran Nibras</title>
+  </head>
+  <body>
+    <!-- Panggil file eksternal script_3.js -->
+    <script src="scripts/script_3.js"></script>
+
+    <!-- Buat JavaScript internal -->
+    <script>
+      // Buat variabel (const)
+      const nama = "Zahran Nibras";
+      const npm = "24312262";
+      const jurusan = "Informatika";
+      const angkatan = "2024";
+
+      // Buat variabel (let)
+      let fakultas;
+      // Isi nilai fakultas
+      fakultas = "FTIK";
+
+      // Tampilkan hasil dengan konkatenasi
+      document.write("Nama : " + nama + " | NPM : " + npm + "<br>");
+      document.write("Jurusan : " + jurusan + " | Angkatan : " + angkatan);
+      document.write("<br>");
+
+      // Tampilkan hasil dengan template literal
+      document.write(`Angkatan : ${angkatan} <br>Jurusan : ${jurusan}`);
+      document.write("<br>");
+      document.write(`Fakultas : ${fakultas}`);
+    </script>
+  </body>
+</html>

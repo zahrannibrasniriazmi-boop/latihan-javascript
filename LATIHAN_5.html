@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function - Zahran Nibras</title>
+  </head>
+  <body>
+    <h3>Latihan Function - Zahran Nibras (24312262)</h3>
+
+    <!-- Area input mata kuliah -->
+    <div>
+      <div>
+        <label for="txt_matakuliah">Mata Kuliah :</label>
+      </div>
+      <div>
+        <input type="text" id="txt_matakuliah" placeholder="Contoh: Pemrograman Web" />
+      </div>
+    </div>
+
+    <!-- Area dropdown huruf mutu -->
+    <div style="margin-top: 8px">
+      <div>
+        <label for="cbo_huruf_mutu">Huruf Mutu :</label>
+      </div>
+      <select id="cbo_huruf_mutu">
+        <option value="a">A</option>
+        <option value="b">B</option>
+        <option value="c">C</option>
+        <option value="d">D</option>
+        <option value="e">E</option>
+      </select>
+    </div>
+
+    <!-- Area hasil -->
+    <div style="margin-top: 10px">
+      <div id="txt_hasil">Hasil :</div>
+    </div>
+
+    <!-- Area tombol -->
+    <div style="margin-top: 10px">
+      <button id="btn_proses" type="button">Proses</button>
+    </div>
+
+    <!-- JavaScript internal -->
+    <script>
+      // Buat variabel komponen
+      const txtMatakuliah = document.querySelector("#txt_matakuliah");
+      const cboHurufMutu = document.querySelector("#cbo_huruf_mutu");
+      const txtHasil = document.querySelector("#txt_hasil");
+      const btnProses = document.querySelector("#btn_proses");
+
+      // Buat fungsi biasa untuk menampilkan hasil
+      function getResult() {
+        const namaMatakuliah = txtMatakuliah.value.trim() || "-";
+        const hurufMutuText = cboHurufMutu.selectedOptions[0].text;
+        const hurufMutuValue = cboHurufMutu.value;
+
+        let keterangan = "";
+
+        // Kondisi percabangan (if / else)
+        if (
+          hurufMutuValue === "a" ||
+          hurufMutuValue === "b" ||
+          hurufMutuValue === "c"
+        ) {
+          keterangan = "Lulus";
+        } else {
+          keterangan = "Tidak Lulus";
+        }
+
+        // Tampilkan hasil
+        txtHasil.textContent = `Hasil : ${namaMatakuliah} | Nilai ${hurufMutuText} (${keterangan})`;
+      }
+
+      // Event untuk tombol Proses dan dropdown Huruf Mutu
+      btnProses.addEventListener("click", getResult);
+      cboHurufMutu.addEventListener("change", getResult);
+    </script>
+  </body>
+</html>
